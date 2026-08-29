@@ -1,0 +1,31 @@
+# 📋 概要
+このページはgitの取り扱いやルールを明文化したものです。  
+
+# 💻 想定環境
+**[GitHubDesktop](https://desktop.github.com/download/)を使用します。**  
+~~SourceTree must die.~~  
+リポジトリの招待を受け取ったらローカル上にクローンしましょう。  
+
+# ✅ gitルール一覧
+- **ブランチはdevelopから切りましょう**  
+ブランチは**必ず**developから切り、developにPR(Pull Request)を送りましょう。  
+間違えてmainに送った場合は自動的にRejectされるようになっていますが、その他ブランチへのPRもRejectします。
+- **ブランチ名は「名前/実装内容」としましょう**  
+進捗確認の際にメンバーの実装内容を分かりやすくする為です。  
+このルールに沿わないブランチは作成できません。  
+例:吉田京志郎/プレイヤーの移動処理
+- **mainへのpush、PRはしないようにしましょう** -  
+設定で不可になっています。  
+- **Prefixを守りましょう**  
+コミットのSummaryを記述する際はPrefix(接頭辞)を付けて、`(Prefix): (実装内容)`としましょう。  
+また、:の後に半角空白を空けるようにしてください。  
+
+| Prefix | 意味 | 例 |
+|:--|:-- |:--|
+| feat | 新機能 | feat: プレイヤーの移動処理を追加 |
+| update | 仕様変更 | update: プレイヤーの移動速度を100に変更 |
+| fix | バグ修正 | fix: プレイヤーの当たり判定が小さくなるバグを修正 |
+| refactor | リファクタリング | refactor: Player.csのコメントアウトを追加 |
+
+もし間違えてしまった時は、該当のCommitで右クリックしてAmmendCommitを選択してコミットメッセージを書き換えてください。  
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/e99f8ed4-943d-4ab9-b8cd-bf357440378b" />
