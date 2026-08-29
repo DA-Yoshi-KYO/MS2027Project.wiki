@@ -28,4 +28,6 @@
 | refactor | リファクタリング | refactor: Player.csのコメントアウトを追加 |
 
 もし間違えてしまった時は、該当のCommitで右クリックしてAmmendCommitを選択してコミットメッセージを書き換えてください。  
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/e99f8ed4-943d-4ab9-b8cd-bf357440378b" />
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/e99f8ed4-943d-4ab9-b8cd-bf357440378b" />  
+
+※gitアプリが入っている場合は、prefixの不一致がある場合コミット時に警告が出されます
