@@ -40,7 +40,7 @@ Crash!!!
 
 GPU/ドライバ自体は壊れていないものの、Windows側のタイムアウト(既定2秒)がUnity側の重い処理に対して短すぎることが根本の原因である事が判明した。
 
-# 対処法
+# ✅ 対処法
 GPU応答待ちのタイムアウトまでの時間(TdrDelayレジストリ値)を既定の2秒から延長する。
 
 1. `Win + R` → `regedit` → Enter(管理者確認は「はい」)
@@ -56,13 +56,13 @@ GPU応答待ちのタイムアウトまでの時間(TdrDelayレジストリ値)�
 
 > ⚠️ これはWindows全体に効くシステム設定。あくまで「重い処理中の誤リセットを防ぐ」ワークアラウンドであり、それ以上に長時間GPUがハングした場合は従来通りTDRが働く。
 
-# 補足
+# ➕ 補足
 ## 切り分けの参考になったログの見方
 - `%LOCALAPPDATA%\Unity\Editor\Editor.log` / `Editor-prev.log` にクラッシュ時のスタックトレースとD3D12エラーが記録される
 - `d3d12: Local memory usage: / Budget: / CurrentUsage:` の行でVRAM逼迫かどうかを確認できる(今回は逼迫していなかった)
 - クラッシュ直前の `[WorkerN] Start importing ...` の行を見ると、何をインポート中にクラッシュしたかが分かる → 今回は毎回HDRP系アセットのインポート中だったことが決め手になった
 
-# 環境
+# 💻 環境
 - Unity 6000.3.23f1
 - GPU: NVIDIA GeForce RTX 3050 Laptop GPU (VRAM 4GB)
 - OS: Windows 11  
