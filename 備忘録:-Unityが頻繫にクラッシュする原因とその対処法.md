@@ -67,5 +67,5 @@ GPU応答待ちのタイムアウトまでの時間(TdrDelayレジストリ値)�
 # 環境
 - Unity 6000.3.23f1
 - GPU: NVIDIA GeForce RTX 3050 Laptop GPU (VRAM 4GB)
-- OS: Windows 11
+- OS: Windows 11  
 ※学校指定のPC
