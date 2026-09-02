@@ -1,7 +1,6 @@
 # Unity Editorが頻繁にクラッシュする(D3D12 Device Removed / TDR)
 
-## 症状
-
+# 📋 概要
 - Unity Editorでライティング/ポストプロセスのVolume Profileや HDRP Asset を編集・保存した直後にEditorが突然クラッシュする
 - `Editor.log` に以下のようなスタックトレースが残る
 
@@ -18,13 +17,13 @@ Crash!!!
 0x00007FFXXXXXXXXX (Unity) CheckDeviceStatus
 0x00007FFXXXXXXXXX (Unity) D3D12SwapChain::Present
 0x00007FFXXXXXXXXX (Unity) GfxTaskExecutorD3D12::DoPresent
+
+※ 887a0005 = DXGI_ERROR_DEVICE_REMOVED
 ```
+- その後、Unityを再起動しても立ち上がってすぐにクラッシュする
 
-- `887a0005` = `DXGI_ERROR_DEVICE_REMOVED`
-- クラッシュ発生タイミングは決まって **アセットの再インポート/シェーダー再構築の最中**(例: `HDRenderPipelineAsset.asset` や `HDRP High Fidelity.asset` などをインポートしているログ行の直後)
-
-## 原因の切り分け(やったこと・分かったこと)
-
+# 🤔 原因
+## 原因の切り分け
 最初は「GPUスペック不足(Ray Tracing / Water Rendering / Volumetric Cloudsの負荷)」を疑ったが、以下の検証で否定された。
 
 | 試したこと | 結果 |
@@ -35,18 +34,16 @@ Crash!!!
 
 → GPU自体やドライバの不具合ではなく、**Windowsの GPU応答タイムアウト(TDR: Timeout Detection and Recovery)の誤爆**と判明。
 
-### TDR誤爆の仕組み
-
+## TDR誤爆の仕組み
 1. HDRP AssetやVolume Profileを変更すると、Unityはシェーダーバリアントの再構築など重い処理をメインスレッドで行う
 2. その間、画面描画(`Present`)が数秒間止まる
 3. Windowsは既定で「GPUが2秒応答しなければフリーズ」とみなし、**ディスプレイドライバを強制リセット**する(TDR)
 4. UnityのD3D12バックエンドはこのリセットからの復帰に対応しておらず、`Device Removed` としてクラッシュする
 
-GPU/ドライバ自体は壊れていない。Windows側のタイムアウト(既定2秒)が、Unity側の重い処理に対して短すぎることが根本原因。
+GPU/ドライバ自体は壊れていないものの、Windows側のタイムアウト(既定2秒)がUnity側の重い処理に対して短すぎることが根本の原因である事が判明した。
 
-## 対処法: TdrDelayレジストリ値を延長する
-
-GPU応答待ちのタイムアウトを既定の2秒から延長する。
+# 対処法
+GPU応答待ちのタイムアウトまでの時間(TdrDelayレジストリ値)を既定の2秒から延長する。
 
 1. `Win + R` → `regedit` → Enter(管理者確認は「はい」)
 2. 以下のパスに移動
@@ -59,10 +56,10 @@ GPU応答待ちのタイムアウトを既定の2秒から延長する。
 
 これでUnity側の重いインポート/シェーダー再構築処理が数秒〜10秒程度かかっても、Windowsが誤ってGPUをリセットしなくなる。
 
-> ⚠️ これはWindows全体に効くシステム設定。あくまで「重い処理中の誤リセットを防ぐ」ワークアラウンドであり、それ以上に長時間GPUが本当にハングした場合は従来通りTDRが働く。
+> ⚠️ これはWindows全体に効くシステム設定。あくまで「重い処理中の誤リセットを防ぐ」ワークアラウンドであり、それ以上に長時間GPUがハングした場合は従来通りTDRが働く。
 
-## 補足: 切り分けの参考になったログの見方
-
+# 補足
+## 切り分けの参考になったログの見方
 - `%LOCALAPPDATA%\Unity\Editor\Editor.log` / `Editor-prev.log` にクラッシュ時のスタックトレースとD3D12エラーが記録される
 - `d3d12: Local memory usage: / Budget: / CurrentUsage:` の行でVRAM逼迫かどうかを確認できる(今回は逼迫していなかった)
 - クラッシュ直前の `[WorkerN] Start importing ...` の行を見ると、何をインポート中にクラッシュしたかが分かる → 今回は毎回HDRP系アセットのインポート中だったことが決め手になった
