@@ -1,5 +1,3 @@
-# Unity Editorが頻繁にクラッシュする(D3D12 Device Removed / TDR)
-
 # 📋 概要
 - Unity Editorでライティング/ポストプロセスのVolume Profileや HDRP Asset を編集・保存した直後にEditorが突然クラッシュする
 - `Editor.log` に以下のようなスタックトレースが残る
