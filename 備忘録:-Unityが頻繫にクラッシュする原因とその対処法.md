@@ -64,8 +64,8 @@ GPU応答待ちのタイムアウトまでの時間(TdrDelayレジストリ値)�
 - `d3d12: Local memory usage: / Budget: / CurrentUsage:` の行でVRAM逼迫かどうかを確認できる(今回は逼迫していなかった)
 - クラッシュ直前の `[WorkerN] Start importing ...` の行を見ると、何をインポート中にクラッシュしたかが分かる → 今回は毎回HDRP系アセットのインポート中だったことが決め手になった
 
-## 環境
-
+# 環境
 - Unity 6000.3.23f1
 - GPU: NVIDIA GeForce RTX 3050 Laptop GPU (VRAM 4GB)
 - OS: Windows 11
+※学校指定のPC
