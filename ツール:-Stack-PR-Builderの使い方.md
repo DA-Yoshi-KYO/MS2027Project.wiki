@@ -15,7 +15,8 @@
    - https://dotnet.microsoft.com/download/dotnet/8.0 → 「.NET Desktop Runtime 8.0.x (x64)」
    - Visual StudioやUnityでC#開発をしているPCなら既に入っていることが多いです
 2. **GitHub CLI (`gh`)** をインストール: https://cli.github.com/
-3. ログイン
+3. ログイン  
+ターミナル(PowerShell,cmdなど)で
    ```bash
    gh auth login
    ```
@@ -37,7 +38,7 @@
    2. `Enter` キーを押すとブラウザで https://github.com/login/device が開く
    3. 開いたページの「Authorize your device」画面で、先ほどコピーしたコードを入力
    4. 「Continue」→「Authorize <組織/ユーザー名>」(緑のボタン)をクリック
-   5. ターミナルに戻り、ログイン成功のメッセージが出ていればOK
+   5. ターミナル(PowerShell,cmdなど)に戻り、ログイン成功のメッセージが出ていればOK
 
 
 4. **`gh-stack` 拡張**をインストール
