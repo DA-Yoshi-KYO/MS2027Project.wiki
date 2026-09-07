@@ -56,21 +56,21 @@ GitHubDesktopSetup-x64.exeを叩いてGitHubのアカウントでログインし
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/83c5da0a-9982-473e-b036-940029ac3181" />  
 
 UnityHubSetup-x64.exeを叩き、インストール先の指定やインストールが終了したらUnityHubを起動しましょう。  
-まだこのままではUnity本体が入っていないので、今回の制作で使用するバージョンである **【2022.3.62f3】** をインストールします。  
+まだこのままではUnity本体が入っていないので、今回の制作で使用するバージョンである **【6000.3.23f1】** をインストールします。  
 モジュールはなにも必要ないので、そのままインストールしましょう。  
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/ee4e4750-6d1d-484d-ac7e-05231c0c8fa4" />
-<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/b277f337-ddc6-4ff6-9634-6de893047f85" />
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/5edba302-2bd1-4aee-8fe0-d8547b42dd25" />  
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/5ee3cf0e-d6c8-4121-af3e-713d96c83167" />  
 
 インストールが終わったら、実際にプロジェクトを追加します。  
 `追加->ディスクから加える`を選択し、先ほどGitHubDesktopからローカルパスに保存したプロジェクトを開きます。  
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/090150bc-f9b3-48f9-a5b3-1ae883d147bd" />
-<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/2830a8b9-0895-42c5-9658-53fc5bf9fd97" />  
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/55a83a33-cc0d-4ffe-8a2b-c2b0efd923a6" />  
 ↑これらのファイルがあるフォルダを開く！  
 
 以下のようにGCGのプロジェクトがあればOKです。  
 ※念のため開いてみるのも良い  
-<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/6a03790f-529e-43c3-b3b7-6bee582170cd" />
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/763c0371-7a0f-4b7b-8097-135e75844a87" />  
 
 [Unity Hub 日本語版ダウンロード＆インストール方法・初心者向けガイド](https://webspot.info/unity-hub-japanese-download/)を参考
 
