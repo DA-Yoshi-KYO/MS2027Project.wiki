@@ -47,3 +47,4 @@
 
 PRに問題が無いかどうかは、GithubActionが確認してくれます。  
 全てにチェックマークが付けばそのPRは問題ありません。レビューとマージを待機してください。
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/5aabb747-4511-41d2-ac58-9f499b66f52d" />
