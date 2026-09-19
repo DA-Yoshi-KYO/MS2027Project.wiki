@@ -66,6 +66,12 @@
       "wikiHash": "1dd529ecf9f1c3f3260eee27435344bbe8dea400",
       "confHash": "618f04894edc0df3db35317b59e69bf9fa4c3216",
       "version": 1
+    },
+    "ScriptSearch": {
+      "id": "13860865",
+      "wikiHash": "653f3cbd61426220b00ab89c03b893bf470ca0f1",
+      "confHash": "653f3cbd61426220b00ab89c03b893bf470ca0f1",
+      "version": 2
     }
   }
 }
