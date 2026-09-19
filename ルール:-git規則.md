@@ -37,3 +37,10 @@
 しかし、1つのブランチにまとめてPRを送ると、今度はレビューが面倒になります。  
 そこで要素ごとにコミットし、StackedPRを送ることでレビューを容易にしましょう。  
 [参考Wiki](https://github.com/DA-Yoshi-KYO/MS2027Project/wiki/%E3%83%84%E3%83%BC%E3%83%AB:-Stack-PR-Builder%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
+
+## PRを送る時は各種項目が入力されているか確認しましょう
+* Assigness - 自分がアサインされていることを確認してください。(自動入力されます)
+* Labels - 実装時は「実装依頼」、バグの修正時は「バグ修正」のラベルを付けてください。
+* Projects - MS2027が入っており、StartDateがブランチを切った日、EndDateがPRを送った日になっていることを確認してください。(自動入力されます)
+* Milestone - 現在のマイルストーンが入力されているか確認してください。(自動入力されます)
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/f1e2aa33-7f4a-4e58-b186-46a09bbe1036" />
