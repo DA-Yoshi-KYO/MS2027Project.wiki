@@ -44,5 +44,6 @@
 * Projects - MS2027が入っており、StartDateがブランチを切った日、EndDateがPRを送った日になっていることを確認してください。(自動入力されます)
 * Milestone - 現在のマイルストーンが入力されているか確認してください。(自動入力されます)
 <img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/f1e2aa33-7f4a-4e58-b186-46a09bbe1036" />  
+
 PRに問題が無いかどうかは、GithubActionが確認してくれます。  
 全てにチェックマークが付けばそのPRは問題ありません。レビューとマージを待機してください。
