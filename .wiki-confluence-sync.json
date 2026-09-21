@@ -72,6 +72,12 @@
       "wikiHash": "653f3cbd61426220b00ab89c03b893bf470ca0f1",
       "confHash": "653f3cbd61426220b00ab89c03b893bf470ca0f1",
       "version": 2
+    },
+    "実装物:CS_Matching": {
+      "id": "22741003",
+      "wikiHash": "9366e5c69675516a3e8786bc642d956d0261bfdf",
+      "confHash": "5abf5b708fd0d133fc5e29e856e8b58696bf88bc",
+      "version": 1
     }
   }
 }
