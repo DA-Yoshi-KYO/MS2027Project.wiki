@@ -3,8 +3,8 @@
 やることは「決まった場所にファイルを置く → `designer_develop` ブランチで commit → push」だけです。
 
 ```
-【進捗】 Artist/ に作業データを置く ──→ commit & push ──→ Discord「📝 作業進捗」
-【完成】 Assets/Designer/ に書き出す ─→ commit & push ──→（自動で Unity に取り込み）──→ Discord「✅ 作業完了」
+【進捗】 Artist/... に作業データを置く ──→ commit & push ──→ Discord「📝 作業進捗」
+【完成】 Assets/Designer/... に書き出す ─→ commit & push ──→（自動で Unity に取り込み）──→ Discord「✅ 作業完了」
 ```
 
 # ▶️ 手順
