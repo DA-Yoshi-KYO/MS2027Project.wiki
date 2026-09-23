@@ -46,6 +46,8 @@ GitHubDesktopSetup-x64.exeを叩いてGitHubのアカウントでログインし
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/66076761-5cd7-4608-9426-379d552da4da"/>  
 ※Chooseからプロジェクトを保存するローカルパスを指定しましょう(Cドライブ直下がおすすめ)  
 
+今回はGitLFSを使用するので、
+
 以下のような画面になればOKです。  
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/405599a3-0124-43cf-b8f8-0f8974e1ad80" />
 
