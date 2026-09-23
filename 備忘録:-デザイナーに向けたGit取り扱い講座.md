@@ -74,8 +74,3 @@ UnityHubSetup-x64.exeを叩き、インストール先の指定やインスト�
 
 [Unity Hub 日本語版ダウンロード＆インストール方法・初心者向けガイド](https://webspot.info/unity-hub-japanese-download/)を参考
 
-# 📝 使い方
-## 素材のアップロード
-
-## コミット＆プッシュ
-
